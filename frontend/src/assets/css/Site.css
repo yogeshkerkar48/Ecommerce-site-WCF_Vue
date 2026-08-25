@@ -1,0 +1,36 @@
+body {
+    padding-top: 70px;
+    padding-bottom: 20px;
+}
+
+/* Keep the auth panel and mini-cart inline in the navbar. asp:Panel and
+   asp:UpdatePanel render as block-level <div>s by default, which would push
+   the mini-cart onto a second line and make the fixed navbar overlap content. */
+.navbar-inline {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.body-content {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.product-card img {
+    max-width: 100%;
+    height: auto;
+}
+
+.product-card .price {
+    display: block;
+    font-weight: bold;
+    margin: 8px 0;
+}

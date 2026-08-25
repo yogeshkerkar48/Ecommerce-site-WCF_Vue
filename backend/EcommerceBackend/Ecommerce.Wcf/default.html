@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Legacy eCommerce - WCF Services</title>
+    <style>
+        body {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            background-color: #222;
+            color: #ccc;
+            padding-top: 60px;
+        }
+        .banner {
+            background-color: #080808;
+            border-bottom: 1px solid #333;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            line-height: 50px;
+            padding-left: 20px;
+        }
+        .banner .brand { color: #9d9d9d; font-size: 18px; }
+        .container { max-width: 720px; margin: 0 auto; padding: 0 15px; }
+        h1 { color: #fff; font-size: 28px; margin-bottom: 8px; }
+        p.lead { font-size: 16px; color: #ccc; }
+        a { color: #337ab7; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        table { width: 100%; margin-top: 20px; border-collapse: collapse; }
+        th, td {
+            text-align: left;
+            padding: 8px;
+            border: 1px solid #3c3c3c;
+            font-size: 14px;
+            word-break: break-all;
+        }
+        th { background-color: #080808; color: #9d9d9d; }
+        td:first-child { width: 45%; }
+        code { color: #5cb85c; font-family: Consolas, monospace; }
+        .hint { margin-top: 20px; font-size: 13px; color: #777; }
+    </style>
+</head>
+<body>
+    <div class="banner"><span class="brand">&#128722; Legacy Store &mdash; WCF Services</span></div>
+    <div class="container">
+        <h1>eCommerce WCF Service is running</h1>
+        <p class="lead">
+            This host exposes WCF REST services (JSON over HTTP) &mdash; the UI is the Vue app on
+            <a href="http://localhost:5175/">http://localhost:5175</a>.
+        </p>
+        <table>
+            <tr><th>Endpoint</th><th>URL</th></tr>
+            <tr><td>Health check</td><td><a href="Services/HealthService.svc/status"><code>/Services/HealthService.svc/status</code></a></td></tr>
+            <tr><td>Categories</td><td><a href="Services/CategoryService.svc/tree"><code>/Services/CategoryService.svc/tree</code></a></td></tr>
+            <tr><td>Products</td><td><a href="Services/ProductService.svc/products"><code>/Services/ProductService.svc/products</code></a></td></tr>
+            <tr><td>Product detail</td><td><code>/Services/ProductService.svc/products/{id}</code></td></tr>
+            <tr><td>Login</td><td><code>POST /Services/AuthService.svc/login</code></td></tr>
+            <tr><td>Register</td><td><code>POST /Services/AuthService.svc/register</code></td></tr>
+            <tr><td>Place order</td><td><code>POST /Services/CheckoutService.svc/complete</code></td></tr>
+            <tr><td>My orders</td><td><code>GET /Services/OrderService.svc/orders</code> <span style="color:#777">(Bearer token)</span></td></tr>
+        </table>
+        <p class="hint">
+            Note: the Vue dev server exposes these under an <code>/api</code> prefix
+            (e.g. <code>http://localhost:5175/api/Services/ProductService.svc/products</code>).
+        </p>
+    </div>
+</body>
+</html>

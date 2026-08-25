@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="399a0fe88ffc45be8e5aa3a15bb340b1" Name="Diagram1" >
+        <EntityTypeShape EntityType="LegacyEcommerceDbModel.CartItem" Width="1.5" PointX="3" PointY="6.5" />
+        <EntityTypeShape EntityType="LegacyEcommerceDbModel.Category" Width="1.5" PointX="1.5" PointY="9.5" />
+        <EntityTypeShape EntityType="LegacyEcommerceDbModel.Customer" Width="1.5" PointX="5.75" PointY="1" />
+        <EntityTypeShape EntityType="LegacyEcommerceDbModel.Order" Width="1.5" PointX="8" PointY="0.875" />
+        <EntityTypeShape EntityType="LegacyEcommerceDbModel.Product" Width="1.5" PointX="0.75" PointY="3" />
+        <EntityTypeShape EntityType="LegacyEcommerceDbModel.ProductImage" Width="1.5" PointX="3" PointY="1.125" />
+        <EntityTypeShape EntityType="LegacyEcommerceDbModel.ProductVariant" Width="1.5" PointX="3" PointY="3.875" />
+        <AssociationConnector Association="LegacyEcommerceDbModel.FK__CartItem__Produc__60A75C0F" />
+        <AssociationConnector Association="LegacyEcommerceDbModel.FK__Category__Parent__4AB81AF0" />
+        <AssociationConnector Association="LegacyEcommerceDbModel.FK__Product__Categor__4E88ABD4" />
+        <AssociationConnector Association="LegacyEcommerceDbModel.FK__Order__CustomerI__5BE2A6F2" />
+        <AssociationConnector Association="LegacyEcommerceDbModel.FK__ProductIm__Produ__534D60F1" />
+        <AssociationConnector Association="LegacyEcommerceDbModel.FK__ProductVa__Produ__571DF1D5" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
